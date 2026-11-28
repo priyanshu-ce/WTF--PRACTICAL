@@ -1,0 +1,56 @@
+prac 3 changes file                                                                                                                                                   What change have i made to the given code: I modified Practical3's index.html by changing the original rate value of 5 to 6.
+I selected this small change to use a slightly different default interest rate in the Simple Interest Table. No other calculations were changed.
+
+Effect on the project: When the page runs, the Rate (%) field in the Simple Interest Table will initially show 6 instead of 5.
+Clicking Generate 5-Year Table will calculate the table using 6% until the student enters another value.
+The formula and for loop remain unchanged, so the rest of the interest table still works in the same way.
+
+What I learned: I learned that the value attribute sets the starting value of an HTML number input.
+In practical 3, the practical3.js calculation reads this value when the table button is clicked.
+Changing the default value affects the displayed input and the table result without changing the JavaScript calculation itself.
+
+GitHub Link: https://github.com/priyanshu-ce/WTF--PRACTICAL
+
+prac 4
+Why I made these changes: I modified Practical4 js file by changing text style color from "blue" to "darkgreen".
+I selected this change to make the text use a dark green colour in the Change Style example.
+The font weight statement and the Change Style event listener remain unchanged.
+
+Effect on the project: When I open Practical 4 and click the Change Style button, the text will become bold and dark green.
+Only the Change Style action is affected by this colour change.
+
+What I learned: I learned that text.style.color changes the CSS colour applied through JavaScript.
+The styleBtn event listener finds the changeText element and changes its style when the button is clicked.
+This practical shows how a JavaScript event handler can directly update an HTML element's appearance.
+
+GitHub Link: https://github.com/priyanshu-ce/WTF--PRACTICAL
+
+prac 5
+Why I made these changes: I modified Practical 5's index.html by changing all three validation colour values from #b01d2b to #a34f00.
+The three .error, .invalid input,  and .invalid now use the same dark orange colour.
+I selected this small change to show field-level validation in a dark orange shade instead of red.
+
+Effect on the project: When the Patient Registration form has an invalid field, its error message, border or consent label will use #a34f00.
+These colours appear in the error text, invalid input or fieldset borders and the consent label.
+
+What I learned: I learned that CSS selectors can change the colour of different parts of an HTML form.
+In practical 5's index.html, each value controls text or border colour for invalid form fields.
+Changing only the colour value preserves the existing form structure and JavaScript validation behaviour.
+
+
+GitHub Link: https://github.com/priyanshu-ce/WTF--PRACTICAL
+
+prac 6
+
+Why I made these changes: I modified Practical 6's js by replacing the catch block message with a clearer travel package loading message. The original text began with "Error:" and now begins with "Unable to load travel packages:".
+I selected this change so the message explains the loading failure.
+
+Effect on the project: When fetching packages fails, the status area shows "Unable to load travel packages:" followed by the error message and retry instruction. This affects the catch block inside the loadPackages(fileName) function, especially after a failed fetch or JSON error.
+The Fetch API structure, status class and the rest of the timer, storage and callback code remain unchanged.
+
+What I learned: I learned that a catch block in loadPackages(fileName) handles errors thrown during fetching or JSON processing.
+The status.textContent statement controls the text shown to the user in the fetch status area.
+
+
+GitHub Link: https://github.com/priyanshu-ce/WTF-PRACTICAL.git
+
